@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mikecopenhaver.github.io/lucky-cat-support/sitemap.xml
